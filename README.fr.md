@@ -1,6 +1,10 @@
+<img src="assets/logo.svg" alt="" width="96">
+
 # fivem-optimize
 
 *[English version](README.md)*
+
+**[Site web](https://senderidentifier.github.io/fivem-optimize/)**
 
 Un skill Claude Code qui rend une ressource FiveM moins gourmande sans changer ce qu'elle fait. Il marche avec ESX, QBCore, Qbox, ox_core, en standalone et avec un framework maison : il lit d'abord ton projet et réutilise ce qui existe.
 

@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>fivem-optimize — a lighter FiveM resource, same behaviour</title>
+<meta name="description" content="A Claude Code skill that makes FiveM resources cheaper without changing what they do, on any framework.">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400..800&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <a class="brand" href="#top"><img src="logo.svg" alt="" width="32" height="32">fivem-optimize</a>
+  <div>
+    <button class="lang" type="button">FR</button>
+    <a class="small" href="#install" data-fr="Installer">Install</a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <canvas id="night" aria-hidden="true"></canvas>
+  <h1 data-fr="Ton serveur mérite de respirer.">Give your server room to breathe.</h1>
+  <p class="lead" data-fr="fivem-optimize est un skill Claude Code. Il allège tes ressources FiveM sans changer ce qu’elles font, avec ESX, QBCore, Qbox ou ton framework maison.">fivem-optimize is a Claude Code skill. It makes your FiveM resources lighter without changing what they do, on ESX, QBCore, Qbox or your own framework.</p>
+  <a class="cta" href="#install"><span data-fr="Installer le skill">Install the skill</span></a>
+
+  <div class="tilt">
+    <div class="monitor" id="monitor">
+      <div class="bar"><b>resmon</b><span>garage</span><span class="state" id="state"></span></div>
+      <div class="rows" id="rows"></div>
+      <div class="diff"><code class="old" id="old"></code><code class="new" id="new"></code></div>
+    </div>
+  </div>
+  <p class="note" data-fr="Exemple tiré d’une ressource de test, à 60 images/s, loin d’un garage, 64 joueurs. Calculé d’après le code, pas mesuré en jeu.">Example from a test resource, at 60 frames/s, away from a garage, 64 players. Counted from the code, not measured in game.</p>
+</section>
+
+<div class="marquee" aria-hidden="true"><div id="marquee"></div></div>
+
+<section class="bento">
+  <h2 data-fr="Ce qu’il traque">What it hunts</h2>
+  <div class="grid">
+    <article class="card wide">
+      <div class="art loop"><div class="ticks"></div><code>Wait(0)</code><code>Wait(500)</code></div>
+      <h3 data-fr="Les boucles qui ne dorment jamais">Loops that never sleep</h3>
+      <p data-fr="Il les fait dormir loin du joueur. DrawMarker reste à chaque image, sinon il clignote.">It lets them sleep away from the player. DrawMarker stays every frame, or it flickers.</p>
+    </article>
+    <article class="card">
+      <div class="art radar"><i></i><i></i><i></i><span></span><b></b></div>
+      <h3 data-fr="Les distances lentes">Slow distance checks</h3>
+      <p data-fr="Une lecture de position, une longueur de vecteur.">One position read, one vector length.</p>
+    </article>
+    <article class="card">
+      <div class="art net"><span class="node">client</span><div class="wire"><i></i><i></i><i></i></div><span class="node">server</span></div>
+      <h3 data-fr="Les événements en rafale">Event floods</h3>
+      <p data-fr="Envoyés quand quelque chose change.">Sent when something changes.</p>
+    </article>
+    <article class="card">
+      <div class="art sql"><i></i><i></i><i></i><i></i><i></i><i></i><b></b></div>
+      <h3 data-fr="Les requêtes répétées">Repeated queries</h3>
+      <p data-fr="Une requête groupée au lieu d’une par joueur.">One grouped query instead of one per player.</p>
+    </article>
+    <article class="card">
+      <div class="art nui"><span>$ 12 450</span></div>
+      <h3 data-fr="Le NUI à chaque image">NUI every frame</h3>
+      <p data-fr="L’interface se met à jour quand la valeur change.">The interface updates when the value changes.</p>
+    </article>
+  </div>
+</section>
+
+<section class="install" id="install">
+  <div class="frame">
+    <img src="logo.svg" alt="" width="72" height="72">
+    <h2 data-fr="Installe-le en une minute">Install it in a minute</h2>
+    <p data-fr="Dans Claude Code, l’une après l’autre. Puis demande « optimise cette ressource ».">Inside Claude Code, one after the other. Then ask “optimize this resource”.</p>
+    <div class="cmd"><code>/plugin marketplace add senderidentifier/fivem-optimize</code><button type="button" data-fr="Copier">Copy</button></div>
+    <div class="cmd"><code>/plugin install fivem-optimize@fivem-optimize</code><button type="button" data-fr="Copier">Copy</button></div>
+    <p class="warn" data-fr="Fais un commit avant : il modifie les fichiers.">Commit first: it edits files.</p>
+    <a class="cta" href="https://github.com/senderidentifier/fivem-optimize"><span data-fr="Voir sur GitHub">View on GitHub</span></a>
+  </div>
+</section>
+
+<section class="faq">
+  <h3 data-fr="Fait-il mieux que Claude seul ?">Does it do better than Claude alone?</h3>
+  <p data-fr="Pas sur notre essai : une petite ressource inventée, une exécution de chaque côté, des résultats presque identiques. Rien n’a été lancé en jeu. Il sert à avoir toujours la même démarche.">Not in our test: one small invented resource, one run each, nearly the same results. Nothing was run in game. It gives you the same method every time.</p>
+  <p class="legal" data-fr="Projet indépendant, sans lien avec Cfx.re ni Rockstar Games. Licence MIT.">Independent project, not affiliated with Cfx.re or Rockstar Games. MIT license.</p>
+</section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
