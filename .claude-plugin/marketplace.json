@@ -1,7 +1,7 @@
 {
   "name": "fivem-optimize",
   "description": "A FiveM optimization skill for Claude Code.",
-  "owner": { "name": "senderidentifier" },
+  "owner": { "name": "Jules" },
   "plugins": [
     { "name": "fivem-optimize", "source": "./", "description": "Performance optimization for FiveM resources on any framework." }
   ]
